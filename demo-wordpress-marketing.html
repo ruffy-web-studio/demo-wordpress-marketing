@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boostly Digital — Digital Marketing Agency That Grows Brands</title>
+<meta name="description" content="Boostly Digital — SEO, paid ads, social media and content marketing that turn clicks into customers. Get a free marketing audit.">
+<meta property="og:title" content="Boostly Digital — Digital Marketing Agency That Grows Brands">
+<meta property="og:description" content="Boostly Digital — SEO, paid ads, social media and content marketing that turn clicks into customers. Get a free marketing audit.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://picsum.photos/seed/marketing-og/1200/630">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--violet:#6d28d9;--indigo:#4f46e5;--cyan:#06b6d4;--pink:#ec4899;--ink:#0f172a;--muted:#64748b;--bg:#f8fafc}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.demo-badge{position:fixed;top:14px;right:14px;z-index:100;background:#0f172a;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.demo-badge span{color:#22d3ee}
+header{background:linear-gradient(120deg,#4f46e5,#7c3aed 45%,#db2777);color:#fff}
+.nav{max-width:1150px;margin:0 auto;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:900;letter-spacing:-.02em}
+.logo span{color:#22d3ee}
+.nav nav a{color:#fff;text-decoration:none;font-weight:600;margin-left:22px;font-size:15px;opacity:.92}
+.nav nav a:hover{opacity:1;text-decoration:underline}
+.nav .cta{background:#fff;color:#6d28d9;padding:10px 22px;border-radius:999px;font-weight:800;text-decoration:none}
+.hero{max-width:1150px;margin:0 auto;padding:56px 20px 80px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.05;font-weight:900;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#22d3ee,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:18px 0 26px;font-size:18px;opacity:.92;max-width:520px}
+.btn{display:inline-block;background:#fff;color:#6d28d9;font-weight:800;padding:14px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.5);margin-left:12px}
+.dash{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:24px;backdrop-filter:blur(4px)}
+.dash h3{font-size:16px;opacity:.9;margin-bottom:16px}
+.metric{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.metric:last-child{border:0}
+.metric b{font-size:22px}
+.metric .up{color:#4ade80;font-weight:800}
+.bar{height:8px;background:rgba(255,255,255,.25);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#fbbf24);border-radius:99px}
+section{max-width:1150px;margin:0 auto;padding:66px 20px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 38px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);font-weight:900;letter-spacing:-.02em}
+.sec-head p{color:var(--muted);margin-top:8px}
+.kicker{display:inline-block;background:#ede9fe;color:#6d28d9;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.svc{background:#fff;border-radius:18px;padding:28px;box-shadow:0 6px 20px rgba(15,23,42,.06);border-top:4px solid var(--indigo);transition:transform .2s}
+.svc:hover{transform:translateY(-4px)}
+.svc h3{font-size:20px;margin:14px 0 8px}
+.svc p{color:var(--muted);font-size:15px}
+.svc .tagline{font-size:13px;font-weight:800;color:var(--violet);letter-spacing:.06em;text-transform:uppercase}
+.icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.icon svg{width:26px;height:26px}
+.stats{background:linear-gradient(120deg,#0f172a,#312e81);border-radius:24px;color:#fff;padding:44px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px;text-align:center}
+.stat .num{font-size:clamp(36px,4vw,52px);font-weight:900;background:linear-gradient(90deg,#22d3ee,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat p{opacity:.85;font-size:15px;margin-top:4px}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.tab{border:2px solid #c7d2fe;background:#fff;color:#4f46e5;font-weight:700;padding:10px 22px;border-radius:999px;cursor:pointer;font-size:15px}
+.tab.active,.tab:hover{background:#4f46e5;color:#fff}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.case{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+.case .art{height:150px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900;color:#fff;padding:20px;text-align:center}
+.case .body{padding:22px}
+.case h3{font-size:20px;margin-bottom:6px}
+.case p{color:var(--muted);font-size:15px}
+.case .results{display:flex;gap:14px;margin-top:16px;flex-wrap:wrap}
+.case .results div{background:#f1f5f9;border-radius:10px;padding:10px 14px;text-align:center;flex:1;min-width:90px}
+.case .results b{display:block;font-size:20px;color:#6d28d9}
+.case .results span{font-size:12px;color:var(--muted);font-weight:600}
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
+.step{background:#fff;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+.step .n{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#db2777);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+.audit{background:linear-gradient(120deg,#4f46e5,#7c3aed,#db2777);border-radius:24px;padding:44px 36px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.audit h2{font-size:30px;font-weight:900;margin-bottom:10px}
+.audit ul{margin:16px 0 0 20px;opacity:.95}
+.audit form{background:#fff;color:var(--ink);border-radius:18px;padding:28px}
+.audit form h3{font-size:20px;margin-bottom:16px}
+label{font-weight:700;font-size:13px;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;border:2px solid #e2e8f0;border-radius:10px;font-size:15px;font-family:inherit;margin-bottom:14px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#6d28d9}
+.submit{background:linear-gradient(90deg,#4f46e5,#db2777);color:#fff;font-weight:800;padding:14px;border:0;border-radius:999px;cursor:pointer;font-size:16px;width:100%}
+.success{display:none;background:#dcfce7;color:#166534;border-radius:10px;padding:14px;font-weight:700;margin-bottom:14px}
+footer{background:#0f172a;color:#cbd5e1;padding:44px 20px;text-align:center}
+footer p{font-size:14px;margin-top:8px}
+.dash img{width:100%;border-radius:12px;margin-bottom:16px;display:block}
+.case .art{background-size:cover!important;background-position:center}
+.video-sec{background:#fff;border-radius:24px;padding:44px 36px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+.video-sec video{width:100%;border-radius:16px;display:block}
+.video-sec p{color:var(--muted);margin-top:14px}
+footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
+.foot-grid{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:left}
+.foot-grid h4{color:#fff;font-size:16px;margin-bottom:14px}
+.foot-grid a{display:block;color:#94a3b8;text-decoration:none;font-size:14px;margin-bottom:9px}
+.foot-grid a:hover{color:#fff}
+.foot-grid p{font-size:14px;color:#94a3b8;margin-top:8px}
+.foot-bottom{max-width:1150px;margin:36px auto 0;padding-top:20px;border-top:1px solid #1e293b;text-align:center;font-size:13px;color:#64748b}
+.foot-bottom a{color:#22d3ee;text-decoration:none}
+.wa-float{position:fixed;bottom:22px;right:22px;z-index:200;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:780px){.hero,.audit{grid-template-columns:1fr}.nav nav a{margin-left:12px}.foot-grid{grid-template-columns:1fr 1fr}}
+
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.post{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
+.post img{width:100%;height:180px;object-fit:cover;display:block}
+.post .body{padding:22px}
+.post .date{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6d28d9;font-weight:700}
+.post h3{font-size:20px;margin:8px 0}
+.post p{color:#64748b;font-size:15px}
+.post details{margin-top:12px;font-size:15px;color:#64748b}
+.post summary{cursor:pointer;font-weight:700;color:#6d28d9}
+.incl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;text-align:left}
+.incl{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-top:3px solid #6d28d9}
+.incl h3{font-size:17px;margin-bottom:6px}
+.incl h3::before{content:"✓ ";color:#6d28d9}
+.incl p{color:#64748b;font-size:14px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px 0 6px}
+.share-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;font-family:'Segoe UI',Arial,sans-serif}
+.share-fb{background:#1877F2}.share-x{background:#111}.share-wa{background:#25D366}.share-ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.map-wrap{margin-top:28px}
+.map-wrap iframe{width:100%;height:320px;border:0;border-radius:12px;display:block}
+.news-strip{max-width:1100px;margin:0 auto 40px;padding:36px 20px;background:linear-gradient(120deg,#4f46e5,#db2777);border-radius:14px;text-align:center;color:#fff}
+.news-strip h3{font-size:26px;margin-bottom:8px}
+.news-strip p{opacity:.92;margin-bottom:18px}
+.news-strip form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.news-strip input{padding:12px 16px;border:0;border-radius:999px;min-width:260px;font-size:15px;font-family:inherit}
+.news-strip button{background:#0f172a;color:#0f172aTXT;border:0;border-radius:999px;padding:12px 28px;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit}
+.news-ok{display:none;margin-top:14px;font-weight:700;background:rgba(255,255,255,.18);border-radius:10px;padding:12px}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.shop-item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
+.shop-item img{width:100%;height:170px;object-fit:cover;display:block}
+.shop-item .body{padding:20px}
+.shop-item h3{font-size:20px;margin-bottom:6px}
+.shop-item p{color:#64748b;font-size:15px}
+.shop-item .price{font-size:20px;font-weight:700;color:#6d28d9;margin:8px 0 12px}
+.cart-bar{margin-top:24px;background:#fff;border:2px dashed #6d28d9;border-radius:12px;padding:18px;text-align:center;font-size:16px}
+</style>
+</head>
+<body>
+<div class="demo-badge">Demo Website <span>• Boostly</span></div>
+<header>
+  <div class="nav">
+    <div class="logo">Boostly<span>.</span></div>
+    <nav><a href="#services">Services</a><a href="#results">Results</a><a href="#cases">Case Studies</a><a href="#audit">Free Audit</a></nav>
+    <a class="cta" href="#audit">Free Audit</a>
+  </div>
+  <div class="hero">
+    <div>
+      <h1>Marketing That <span>Actually Moves Numbers.</span></h1>
+      <p>SEO, paid ads, social and content — one team, one dashboard, one goal: more customers for your business.</p>
+      <a class="btn" href="#audit">Get My Free Audit</a>
+      <a class="btn btn-ghost" href="#cases">See Our Work</a>
+    </div>
+    <div class="dash">
+      <img src="https://picsum.photos/seed/marketing-team/800/400" alt="Boostly Digital marketing team planning a campaign together" loading="lazy">
+      <h3>Live campaign snapshot — Sample Client</h3>
+      <div class="metric"><span>Organic traffic</span><b>+148%</b></div>
+      <div class="bar"><i style="width:82%"></i></div>
+      <div class="metric"><span>Leads this month</span><b>312</b></div>
+      <div class="bar"><i style="width:64%"></i></div>
+      <div class="metric"><span>Cost per lead</span><b>$9.40 <span class="up">▼ 32%</span></b></div>
+      <div class="bar"><i style="width:45%"></i></div>
+      <div class="metric"><span>Return on ad spend</span><b>5.2×</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="sec-head"><span class="kicker">What We Do</span><h2>Our Services — Full-Funnel Growth, Under One Roof</h2><p>No juggling five freelancers. One senior team owns your traffic, your leads and your revenue.</p></div>
+  <div class="services">
+    <div class="svc" style="border-top-color:#4f46e5"><div class="icon" style="background:#e0e7ff"><svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><div class="tagline">Search</div><h3>SEO &amp; Content</h3><p>Rank on page one for the searches your customers actually make — and stay there with content that converts.</p></div>
+    <div class="svc" style="border-top-color:#db2777"><div class="icon" style="background:#fce7f3"><svg viewBox="0 0 24 24" fill="none" stroke="#db2777" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></div><div class="tagline">Paid Media</div><h3>Google &amp; Meta Ads</h3><p>Profitable campaigns, tested weekly. Every dollar tracked to a lead, a sale or a booked call.</p></div>
+    <div class="svc" style="border-top-color:#06b6d4"><div class="icon" style="background:#cffafe"><svg viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg></div><div class="tagline">Social</div><h3>Social Media Growth</h3><p>Reels, posts and community that turn followers into fans — and fans into paying customers.</p></div>
+    <div class="svc" style="border-top-color:#f59e0b"><div class="icon" style="background:#fef3c7"><svg viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 9h16M9 20h6"/></svg></div><div class="tagline">Web &amp; CRO</div><h3>Landing Pages &amp; CRO</h3><p>Fast pages built to convert, with A/B tests that keep lifting your conversion rate month after month.</p></div>
+    <div class="svc" style="border-top-color:#10b981"><div class="icon" style="background:#d1fae5"><svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M4 4v16M22 6l-10 7L2 6"/></svg></div><div class="tagline">Retention</div><h3>Email Marketing &amp; Automation</h3><p>Welcome flows, abandoned-cart recovery and newsletters that bring customers back again and again.</p></div>
+    <div class="svc" style="border-top-color:#8b5cf6"><div class="icon" style="background:#ede9fe"><svg viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div><div class="tagline">Data</div><h3>Analytics &amp; Reporting</h3><p>A clear monthly report you can actually understand — what worked, what it cost, what happens next.</p></div>
+  </div>
+</section>
+
+<section id="results" style="padding-top:0">
+  <div class="stats">
+    <div class="stat"><div class="num" data-target="250" data-suffix="+">0</div><p>Clients grown</p></div>
+    <div class="stat"><div class="num" data-target="48" data-prefix="$" data-suffix="M">0</div><p>Client revenue generated</p></div>
+    <div class="stat"><div class="num" data-target="312" data-suffix="%">0</div><p>Average traffic growth</p></div>
+    <div class="stat"><div class="num" data-target="98" data-suffix="%">0</div><p>Clients who stay past year one</p></div>
+  </div>
+</section>
+
+<section id="cases" style="padding-top:0">
+  <div class="sec-head"><span class="kicker">Case Studies</span><h2>Real Clients. Real Growth.</h2><p>Filter by industry to see the kind of results we deliver for businesses like yours.</p></div>
+  <div class="tabs">
+    <button class="tab active" data-filter="all">All Industries</button>
+    <button class="tab" data-filter="ecommerce">E-commerce</button>
+    <button class="tab" data-filter="local">Local Business</button>
+    <button class="tab" data-filter="saas">SaaS</button>
+  </div>
+  <div class="case-grid" id="case-grid">
+    <div class="case" data-type="ecommerce"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-1/800/600') center/cover,linear-gradient(135deg,#4f46e5,#06b6d4)">GlowSkin — Beauty Store</div><div class="body"><h3>From $8k to $41k / month</h3><p>Full-funnel Meta ads + SEO rebuild for a skincare brand that was stuck on page three.</p><div class="results"><div><b>5.1×</b><span>ROAS</span></div><div><b>+212%</b><span>Revenue</span></div><div><b>-38%</b><span>Cost / sale</span></div></div></div></div>
+    <div class="case" data-type="local"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-2/800/600') center/cover,linear-gradient(135deg,#db2777,#f59e0b)">SmileCare — Dental Clinic</div><div class="body"><h3>Booked out 6 weeks ahead</h3><p>Local SEO + Google Ads filled the diary of a two-chair clinic in a competitive city.</p><div class="results"><div><b>312</b><span>Leads / mo</span></div><div><b>#1</b><span>Maps rank</span></div><div><b>4.9★</b><span>Rating</span></div></div></div></div>
+    <div class="case" data-type="saas"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-3/800/600') center/cover,linear-gradient(135deg,#7c3aed,#ec4899)">TaskFlow — SaaS Startup</div><div class="body"><h3>0 to 12,000 signups in 9 months</h3><p>Content engine + paid search turned a quiet product launch into a waiting list.</p><div class="results"><div><b>12k</b><span>Signups</span></div><div><b>$11</b><span>Cost / signup</span></div><div><b>+340%</b><span>Organic</span></div></div></div></div>
+    <div class="case" data-type="ecommerce"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-4/800/600') center/cover,linear-gradient(135deg,#059669,#06b6d4)">UrbanThread — Fashion</div><div class="body"><h3>Abandoned carts cut in half</h3><p>Email flows + retargeting recovered revenue the store was losing every single day.</p><div class="results"><div><b>+96%</b><span>Sales</span></div><div><b>31%</b><span>Email revenue</span></div><div><b>3.8×</b><span>ROAS</span></div></div></div></div>
+    <div class="case" data-type="local"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-5/800/600') center/cover,linear-gradient(135deg,#ea580c,#f59e0b)">FitZone — Gym Chain</div><div class="body"><h3>480 new members in one quarter</h3><p>Hyper-local ads + a trial-offer landing page filled three locations at once.</p><div class="results"><div><b>480</b><span>Members</span></div><div><b>$18</b><span>Cost / member</span></div><div><b>+74%</b><span>Trials</span></div></div></div></div>
+    <div class="case" data-type="saas"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-6/800/600') center/cover,linear-gradient(135deg,#0f172a,#4f46e5)">InvoicePro — Fintech</div><div class="body"><h3>Demo bookings up 3×</h3><p>LinkedIn ads + a conversion-focused site rebuild for a B2B invoicing tool.</p><div class="results"><div><b>3×</b><span>Demos</span></div><div><b>-27%</b><span>Cost / demo</span></div><div><b>22%</b><span>Close rate</span></div></div></div></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="video-sec">
+    <div class="sec-head"><span class="kicker">Watch How We Work</span><h2>Inside A Boostly Strategy Session</h2><p>Press play to see a marketing team planning a campaign — the same kind of teamwork that goes into growing your brand.</p></div>
+    <video controls preload="metadata" poster="https://picsum.photos/seed/marketing-video/800/450">
+      <source src="https://videos.pexels.com/video-files/6558232/6558232-hd_1920_1080_25fps.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <p>Video: an office team huddling over a plan, filmed by Pexels.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="sec-head"><span class="kicker">How We Work</span><h2>From Audit To Growth In 4 Steps</h2></div>
+  <div class="process">
+    <div class="step"><div class="n">1</div><h3>Free Audit</h3><p>We dig into your site, ads and competitors and show you exactly what is holding you back.</p></div>
+    <div class="step"><div class="n">2</div><h3>Growth Plan</h3><p>A 90-day plan with clear targets, channels and budget — no jargon, no guesswork.</p></div>
+    <div class="step"><div class="n">3</div><h3>Launch &amp; Test</h3><p>Campaigns go live in week one. We test, measure and improve every single week.</p></div>
+    <div class="step"><div class="n">4</div><h3>Scale What Works</h3><p>Winners get more budget. Losers get cut. Your growth compounds month after month.</p></div>
+  </div>
+</section>
+
+<section id="blog">
+<div class="sec-head"><span class="kicker">From The Blog</span><h2>Marketing Notes &amp; Ideas</h2><p>Practical growth tips from our team — new posts every month.</p></div><div class="blog-grid">
+<article class="post">
+<img src="https://picsum.photos/seed/marketing-blog-1/800/600" alt="Why Your Google Business Profile Is Your Best Free Advert" loading="lazy">
+<div class="body"><div class="date">10 Dec 2026</div><h3>Why Your Google Business Profile Is Your Best Free Advert</h3><p>It costs nothing, it shows up before your website does, and most local businesses barely fill it in.</p>
+<details><summary>Read more</summary><p>A complete profile with photos, opening hours, services and fresh posts can put you on the map — literally. Add new photos every month, answer every review, and post your offers there. It is the closest thing to free advertising on the internet.</p></details></div>
+</article>
+<article class="post">
+<img src="https://picsum.photos/seed/marketing-blog-2/800/600" alt="We Tested 3 Ad Creatives — Here Is What Actually Sold" loading="lazy">
+<div class="body"><div class="date">2 Dec 2026</div><h3>We Tested 3 Ad Creatives — Here Is What Actually Sold</h3><p>Same budget, same audience, three very different ads. Only one of them made money.</p>
+<details><summary>Read more</summary><p>The winner was not the prettiest ad — it was the one with a real customer photo and one clear promise. Pretty stock images lost to honest, specific creative every time. Test your ads like this before you spend big.</p></details></div>
+</article>
+<article class="post">
+<img src="https://picsum.photos/seed/marketing-blog-3/800/600" alt="SEO In 2027: What Still Works (And What Does Not)" loading="lazy">
+<div class="body"><div class="date">20 Nov 2026</div><h3>SEO In 2027: What Still Works (And What Does Not)</h3><p>Helpful content, fast pages and real reviews still win. Keyword stuffing and bought links still lose.</p>
+<details><summary>Read more</summary><p>Google keeps rewarding pages that genuinely answer the search. Write for the customer first, keep your site fast, and earn links from real businesses. The shortcuts stopped working years ago — the basics never did.</p></details></div>
+</article>
+</div>
+</section>
+
+<section id="included">
+<div class="sec-head"><span class="kicker">Your Website, Complete</span><h2>What's Included In Your Website</h2><p>Every website we build comes with all of this included — and this demo page already shows it working.</p></div><div class="incl-grid">
+<div class="incl"><h3>Fully Responsive Design</h3><p>Looks perfect on phones, tablets and desktops — try resizing this page.</p></div>
+<div class="incl"><h3>Blog Integration</h3><p>A built-in blog with real posts — see the blog section on this page.</p></div>
+<div class="incl"><h3>Social Media Sharing</h3><p>One-tap share buttons for Facebook, X, WhatsApp and Instagram — try them below.</p></div>
+<div class="incl"><h3>Google Maps Integration</h3><p>An embedded map so customers can find the business — see it below.</p></div>
+<div class="incl"><h3>Custom Contact Form</h3><p>Claim a free audit with the form below — with an instant on-screen confirmation.</p></div>
+<div class="incl"><h3>Online Booking & E-Commerce</h3><p>Book your free audit online with the form below — a working demo of the online booking your own website can have.</p></div>
+<div class="incl"><h3>Free SEO</h3><p>Title, meta description and Open Graph tags are already set on this page, so Google and social media show it properly.</p></div>
+<div class="incl"><h3>Speed Optimization</h3><p>Lightweight code and optimised images, so pages load fast on any connection.</p></div>
+<div class="incl"><h3>User-Friendly Admin Panel</h3><p>Update text, photos and prices yourself from a simple dashboard — no coding needed.</p></div>
+<div class="incl"><h3>Theme Customization</h3><p>Colours, fonts and layout matched to your brand.</p></div>
+<div class="incl"><h3>24/7 Support</h3><p>Help whenever you need it, day or night.</p></div>
+<div class="incl"><h3>Newsletter & Opt-In</h3><p>A newsletter signup form is on this page — join the list below.</p></div>
+<div class="incl"><h3>Aesthetic Professional Layout</h3><p>A modern, clean design that makes your business look its best.</p></div>
+</div>
+<p style="text-align:center;margin:28px 0 0;font-weight:700">Share this page:</p>
+<div class="share-row">
+<a class="share-btn share-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-marketing.html" target="_blank" rel="noopener">Facebook</a>
+<a class="share-btn share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-marketing.html&text=Boostly%20Digital%20%E2%80%94%20Digital%20Marketing%20Agency%20That%20Grows%20Brands" target="_blank" rel="noopener">X</a>
+<a class="share-btn share-wa" href="https://api.whatsapp.com/send?text=Check%20out%20this%20demo%20website%3A%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-marketing.html" target="_blank" rel="noopener">WhatsApp</a>
+<a class="share-btn share-ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Instagram</a>
+</div>
+<p style="text-align:center;color:MUTED;font-size:14px">The buttons above open each network's share dialog for this demo page. Instagram opens our studio profile, as Instagram has no web share dialog.</p>
+<div class="map-wrap">
+<h3 style="text-align:center;margin-bottom:12px">Find Us On The Map</h3>
+<iframe src="https://maps.google.com/maps?q=Times%20Square%20New%20York&output=embed" loading="lazy" title="Map — Times Square, New York — where our head office sits" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<p style="text-align:center;color:MUTED;font-size:14px;margin-top:10px">Times Square, New York — where our head office sits</p>
+</div>
+</section>
+
+<section id="audit" style="padding-top:0">
+  <div class="audit">
+    <div>
+      <h2>Get Your Free Marketing Audit</h2>
+      <p>Worth $299 — free for a limited time. No obligation, no sales pressure, just honest answers.</p>
+      <ul><li>Full SEO &amp; website health check</li><li>Competitor gap analysis</li><li>Ad account review (if you run ads)</li><li>A 30-minute video call to walk through it</li></ul>
+    </div>
+    <form id="audit-form">
+      <h3>Claim your free audit</h3>
+      <div class="success" id="audit-success"></div>
+      <label for="a-name">Your Name</label><input id="a-name" required placeholder="e.g. Sara Ahmed">
+      <label for="a-email">Work Email</label><input type="email" id="a-email" required placeholder="you@company.com">
+      <label for="a-site">Website URL</label><input type="url" id="a-site" required placeholder="https://yourwebsite.com">
+      <label for="a-budget">Monthly Marketing Budget</label><select id="a-budget"><option>Under $500</option><option>$500 – $2,000</option><option>$2,000 – $5,000</option><option>$5,000+</option></select>
+      <button class="submit" type="submit">Get My Free Audit</button>
+    </form>
+  </div>
+</section>
+
+<section class="news-strip"><div class="news-inner">
+<h3>Growth Tips In Your Inbox</h3>
+<p>One short email a month — what is working in SEO, ads and social right now.</p>
+<form onsubmit="return subscribeNews(event)">
+<input type="email" id="newsEmail2" required placeholder="Your email address">
+<button type="submit">Subscribe</button>
+</form>
+<div class="news-ok" id="newsOk"></div>
+</div></section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="logo" style="color:#fff">Boostly<span>.</span></div>
+      <p>Digital Marketing Agency • hello@boostly.demo • (555) 019-3344</p>
+      <p>We turn clicks into customers.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="#services">SEO &amp; Content</a>
+      <a href="#services">Google &amp; Meta Ads</a>
+      <a href="#services">Social Media Growth</a>
+      <a href="#services">Landing Pages &amp; CRO</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="#cases">Case Studies</a>
+      <a href="#results">Results</a>
+      <a href="#audit">Free Audit</a>
+      <a href="#services">Our Services</a>
+    </div>
+    <div>
+      <h4>Built By Ruffy Web Studio</h4>
+      <a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a>
+      <a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a>
+      <a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">@ruffy_web_studio</a>
+      <a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp: +92 305 3702871</a>
+    </div>
+  </div>
+  <div class="foot-bottom"><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Demo Website By Ruffy Web Studio</a> — this is a sample design, not a real business. &nbsp;|&nbsp; © 2026 Boostly Digital (Demo)</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20the%20Boostly%20Digital%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('active')});
+    btn.classList.add('active');
+    var f=btn.dataset.filter;
+    document.querySelectorAll('.case').forEach(function(card){
+      card.style.display=(f==='all'||card.dataset.type===f)?'':'none';
+    });
+  });
+});
+var counters=document.querySelectorAll('.stat .num');
+var counted=false;
+function runCounters(){
+  if(counted) return;
+  var box=document.querySelector('.stats');
+  if(!box) return;
+  var top=box.getBoundingClientRect().top;
+  if(top>window.innerHeight) return;
+  counted=true;
+  counters.forEach(function(el){
+    var target=parseInt(el.dataset.target,10);
+    var prefix=el.dataset.prefix||'';
+    var suffix=el.dataset.suffix||'';
+    var start=null;
+    function tick(ts){
+      if(!start) start=ts;
+      var p=Math.min((ts-start)/1400,1);
+      el.textContent=prefix+Math.round(target*p)+suffix;
+      if(p<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+}
+window.addEventListener('scroll',runCounters);
+runCounters();
+document.getElementById('audit-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=document.getElementById('a-name').value;
+  var site=document.getElementById('a-site').value;
+  var box=document.getElementById('audit-success');
+  box.textContent='Thank you, '+name+'! Your free audit for '+site+' is booked. We will email your report and call time within 2 working days.';
+  box.style.display='block';
+});
+function subscribeNews(e){e.preventDefault();var box=document.getElementById('newsOk');box.style.display='block';box.textContent='Thank you! You are on the list — watch your inbox for our next update.';e.target.reset();return false;}
+</script>
+</body>
+</html>
