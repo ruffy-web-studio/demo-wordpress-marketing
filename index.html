@@ -3,146 +3,162 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Boostly Digital — Digital Marketing Agency That Grows Brands</title>
-<meta name="description" content="Boostly Digital — SEO, paid ads, social media and content marketing that turn clicks into customers. Get a free marketing audit.">
+<title>Boostly Digital — Digital Marketing Agency That Grows Brands | Demo Website</title>
+<meta name="description" content="Boostly Digital — SEO, paid ads, social media and content marketing that turn clicks into customers. Try the ROI calculator and get a free marketing audit.">
 <meta property="og:title" content="Boostly Digital — Digital Marketing Agency That Grows Brands">
 <meta property="og:description" content="Boostly Digital — SEO, paid ads, social media and content marketing that turn clicks into customers. Get a free marketing audit.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://picsum.photos/seed/marketing-og/1200/630">
+<meta property="og:image" content="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--violet:#6d28d9;--indigo:#4f46e5;--cyan:#06b6d4;--pink:#ec4899;--ink:#0f172a;--muted:#64748b;--bg:#f8fafc}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-.demo-badge{position:fixed;top:14px;right:14px;z-index:100;background:#0f172a;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.3)}
-.demo-badge span{color:#22d3ee}
-header{background:linear-gradient(120deg,#4f46e5,#7c3aed 45%,#db2777);color:#fff}
-.nav{max-width:1150px;margin:0 auto;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.logo{font-size:26px;font-weight:900;letter-spacing:-.02em}
-.logo span{color:#22d3ee}
-.nav nav a{color:#fff;text-decoration:none;font-weight:600;margin-left:22px;font-size:15px;opacity:.92}
-.nav nav a:hover{opacity:1;text-decoration:underline}
-.nav .cta{background:#fff;color:#6d28d9;padding:10px 22px;border-radius:999px;font-weight:800;text-decoration:none}
-.hero{max-width:1150px;margin:0 auto;padding:56px 20px 80px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.05;font-weight:900;letter-spacing:-.02em}
-.hero h1 span{background:linear-gradient(90deg,#22d3ee,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{margin:18px 0 26px;font-size:18px;opacity:.92;max-width:520px}
-.btn{display:inline-block;background:#fff;color:#6d28d9;font-weight:800;padding:14px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
-.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.5);margin-left:12px}
-.dash{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:24px;backdrop-filter:blur(4px)}
-.dash h3{font-size:16px;opacity:.9;margin-bottom:16px}
-.metric{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+:root{--ink:#0b1220;--ink2:#111c33;--lime:#a3e635;--lime-d:#84cc16;--cyan:#22d3ee;--muted:#64748b;--bg:#f4f6f8;--line:#e2e8f0}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+.demo-badge{position:fixed;top:14px;right:14px;z-index:100;background:var(--lime);color:#0b1220;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.demo-note{background:#f7fee7;border-bottom:1px solid #d9f99d;color:#3f6212;text-align:center;font-size:13px;padding:9px 16px}
+/* Header + hero: dark, left copy / right live dashboard */
+header{background:var(--ink);color:#fff}
+.nav{max-width:1180px;margin:0 auto;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.logo span{color:var(--lime)}
+.nav nav a{color:#e2e8f0;text-decoration:none;font-weight:600;margin-left:22px;font-size:15px}
+.nav nav a:hover{color:var(--lime)}
+.nav .cta{background:var(--lime);color:#0b1220;padding:10px 22px;border-radius:999px;font-weight:800;text-decoration:none}
+.hero{max-width:1180px;margin:0 auto;padding:52px 20px 76px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.04;letter-spacing:-.02em}
+.hero h1 span{color:var(--lime)}
+.hero p{margin:18px 0 26px;font-size:18px;color:#cbd5e1;max-width:520px}
+.btn{display:inline-block;background:var(--lime);color:#0b1220;font-weight:800;padding:14px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:16px;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(163,230,53,.35)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.4);margin-left:12px}
+.btn-ghost:hover{border-color:#fff;box-shadow:none}
+.dash{background:#111c33;border:1px solid #1e293b;border-radius:20px;padding:22px;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.dash img{width:100%;height:150px;object-fit:cover;border-radius:12px;margin-bottom:16px;display:block}
+.dash h3{font-size:15px;color:#94a3b8;margin-bottom:12px;font-family:'Inter',sans-serif;font-weight:600}
+.metric{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #1e293b;font-size:15px}
 .metric:last-child{border:0}
-.metric b{font-size:22px}
-.metric .up{color:#4ade80;font-weight:800}
-.bar{height:8px;background:rgba(255,255,255,.25);border-radius:99px;margin-top:6px;overflow:hidden}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#fbbf24);border-radius:99px}
-section{max-width:1150px;margin:0 auto;padding:66px 20px}
-.sec-head{text-align:center;max-width:640px;margin:0 auto 38px}
-.sec-head h2{font-size:clamp(28px,4vw,40px);font-weight:900;letter-spacing:-.02em}
+.metric b{font-size:21px;font-family:'Space Grotesk',sans-serif}
+.metric .up{color:var(--lime);font-weight:800}
+.bar{height:8px;background:#1e293b;border-radius:99px;margin:4px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--cyan));border-radius:99px}
+/* Sections */
+section{max-width:1180px;margin:0 auto;padding:66px 20px}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 38px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em}
 .sec-head p{color:var(--muted);margin-top:8px}
-.kicker{display:inline-block;background:#ede9fe;color:#6d28d9;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.svc{background:#fff;border-radius:18px;padding:28px;box-shadow:0 6px 20px rgba(15,23,42,.06);border-top:4px solid var(--indigo);transition:transform .2s}
-.svc:hover{transform:translateY(-4px)}
+.kicker{display:inline-block;background:#ecfccb;color:#3f6212;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:12px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:#fff;border-radius:18px;padding:28px;box-shadow:0 6px 20px rgba(11,18,32,.06);border:1px solid var(--line);transition:transform .2s}
+.svc:hover{transform:translateY(-4px);border-color:var(--lime)}
 .svc h3{font-size:20px;margin:14px 0 8px}
 .svc p{color:var(--muted);font-size:15px}
-.svc .tagline{font-size:13px;font-weight:800;color:var(--violet);letter-spacing:.06em;text-transform:uppercase}
-.icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.svc .tagline{font-size:12px;font-weight:800;color:var(--lime-d);letter-spacing:.08em;text-transform:uppercase}
+.icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#f7fee7}
 .icon svg{width:26px;height:26px}
-.stats{background:linear-gradient(120deg,#0f172a,#312e81);border-radius:24px;color:#fff;padding:44px 30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px;text-align:center}
-.stat .num{font-size:clamp(36px,4vw,52px);font-weight:900;background:linear-gradient(90deg,#22d3ee,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat p{opacity:.85;font-size:15px;margin-top:4px}
+/* ROI calculator */
+.roi{background:var(--ink);border-radius:24px;color:#fff;padding:44px 36px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.roi h2{font-size:30px;margin-bottom:10px}
+.roi p{color:#cbd5e1}
+.roi label{font-weight:700;font-size:13px;display:block;margin:22px 0 8px;color:#e2e8f0}
+.roi input[type=range]{width:100%;accent-color:var(--lime)}
+.roi .range-val{font-family:'Space Grotesk',sans-serif;font-size:20px;color:var(--lime);font-weight:700}
+.roi-out{background:#111c33;border:1px solid #1e293b;border-radius:16px;padding:26px}
+.roi-out .row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #1e293b}
+.roi-out .row:last-child{border:0}
+.roi-out .row b{font-family:'Space Grotesk',sans-serif;font-size:22px;color:var(--lime)}
+.roi-out small{color:#94a3b8;display:block;font-size:12px;margin-top:14px}
+/* Stats */
+.stats{background:#fff;border:1px solid var(--line);border-radius:24px;padding:44px 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center;box-shadow:0 6px 20px rgba(11,18,32,.05)}
+.stat .num{font-size:clamp(36px,4vw,52px);font-weight:700;font-family:'Space Grotesk',sans-serif;color:var(--ink)}
+.stat .num em{font-style:normal;color:var(--lime-d)}
+.stat p{color:var(--muted);font-size:15px;margin-top:4px}
+/* Case studies */
 .tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
-.tab{border:2px solid #c7d2fe;background:#fff;color:#4f46e5;font-weight:700;padding:10px 22px;border-radius:999px;cursor:pointer;font-size:15px}
-.tab.active,.tab:hover{background:#4f46e5;color:#fff}
-.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-.case{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(15,23,42,.06)}
-.case .art{height:150px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900;color:#fff;padding:20px;text-align:center}
+.tab{border:2px solid #d9f99d;background:#fff;color:#3f6212;font-weight:700;padding:10px 22px;border-radius:999px;cursor:pointer;font-size:15px;font-family:'Inter',sans-serif}
+.tab.active,.tab:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(11,18,32,.06);border:1px solid var(--line)}
+.case img{width:100%;height:170px;object-fit:cover;display:block}
 .case .body{padding:22px}
 .case h3{font-size:20px;margin-bottom:6px}
 .case p{color:var(--muted);font-size:15px}
-.case .results{display:flex;gap:14px;margin-top:16px;flex-wrap:wrap}
-.case .results div{background:#f1f5f9;border-radius:10px;padding:10px 14px;text-align:center;flex:1;min-width:90px}
-.case .results b{display:block;font-size:20px;color:#6d28d9}
+.case .results{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+.case .results div{background:#f4f6f8;border-radius:10px;padding:10px 14px;text-align:center;flex:1;min-width:90px}
+.case .results b{display:block;font-size:20px;color:var(--lime-d);font-family:'Space Grotesk',sans-serif}
 .case .results span{font-size:12px;color:var(--muted);font-weight:600}
-.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
-.step{background:#fff;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
-.step .n{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#4f46e5,#db2777);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:14px}
+/* Video */
+.video-sec{background:#fff;border-radius:24px;padding:44px 36px;box-shadow:0 6px 20px rgba(11,18,32,.06);border:1px solid var(--line)}
+.video-sec video{width:100%;border-radius:16px;display:block}
+.video-sec p{color:var(--muted);margin-top:14px}
+/* Process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{background:#fff;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(11,18,32,.06);border:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--lime);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:14px;font-family:'Space Grotesk',sans-serif}
 .step h3{font-size:18px;margin-bottom:6px}
 .step p{color:var(--muted);font-size:15px}
-.audit{background:linear-gradient(120deg,#4f46e5,#7c3aed,#db2777);border-radius:24px;padding:44px 36px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:36px}
-.audit h2{font-size:30px;font-weight:900;margin-bottom:10px}
-.audit ul{margin:16px 0 0 20px;opacity:.95}
+/* Blog */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.post{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.post img{width:100%;height:180px;object-fit:cover;display:block}
+.post .body{padding:22px}
+.post .date{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-d);font-weight:700}
+.post h3{font-size:20px;margin:8px 0}
+.post p{color:var(--muted);font-size:15px}
+.post details{margin-top:12px;font-size:15px;color:var(--muted)}
+.post summary{cursor:pointer;font-weight:700;color:var(--lime-d)}
+/* Included */
+.incl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.incl{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-top:3px solid var(--lime-d)}
+.incl h3{font-size:17px;margin-bottom:6px}
+.incl h3::before{content:"✓ ";color:var(--lime-d)}
+.incl p{color:var(--muted);font-size:14px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px 0 6px}
+.share-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px}
+.share-fb{background:#1877F2}.share-x{background:#111}.share-wa{background:#25D366}.share-ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.map-wrap{margin-top:28px}
+.map-wrap iframe{width:100%;height:320px;border:0;border-radius:12px;display:block}
+/* Audit form */
+.audit{background:var(--ink);border-radius:24px;padding:44px 36px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.audit h2{font-size:30px;margin-bottom:10px}
+.audit ul{margin:16px 0 0 20px;color:#cbd5e1}
 .audit form{background:#fff;color:var(--ink);border-radius:18px;padding:28px}
 .audit form h3{font-size:20px;margin-bottom:16px}
 label{font-weight:700;font-size:13px;display:block;margin-bottom:6px}
 input,select,textarea{width:100%;padding:12px 14px;border:2px solid #e2e8f0;border-radius:10px;font-size:15px;font-family:inherit;margin-bottom:14px}
-input:focus,select:focus,textarea:focus{outline:none;border-color:#6d28d9}
-.submit{background:linear-gradient(90deg,#4f46e5,#db2777);color:#fff;font-weight:800;padding:14px;border:0;border-radius:999px;cursor:pointer;font-size:16px;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--lime-d)}
+.submit{background:var(--lime);color:#0b1220;font-weight:800;padding:14px;border:0;border-radius:999px;cursor:pointer;font-size:16px;width:100%;font-family:'Inter',sans-serif}
 .success{display:none;background:#dcfce7;color:#166534;border-radius:10px;padding:14px;font-weight:700;margin-bottom:14px}
-footer{background:#0f172a;color:#cbd5e1;padding:44px 20px;text-align:center}
-footer p{font-size:14px;margin-top:8px}
-.dash img{width:100%;border-radius:12px;margin-bottom:16px;display:block}
-.case .art{background-size:cover!important;background-position:center}
-.video-sec{background:#fff;border-radius:24px;padding:44px 36px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
-.video-sec video{width:100%;border-radius:16px;display:block}
-.video-sec p{color:var(--muted);margin-top:14px}
-footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
-.foot-grid{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:left}
+.news-strip{max-width:1180px;margin:0 auto 40px;padding:40px 20px;background:var(--lime);border-radius:16px;text-align:center;color:#0b1220}
+.news-strip h3{font-size:28px;margin-bottom:8px}
+.news-strip p{opacity:.85;margin-bottom:18px}
+.news-strip form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.news-strip input{padding:12px 16px;border:0;border-radius:999px;min-width:260px;font-size:15px}
+.news-strip button{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:12px 28px;font-weight:700;cursor:pointer;font-size:15px;font-family:'Inter',sans-serif}
+.news-ok{display:none;margin-top:14px;font-weight:700;background:rgba(255,255,255,.55);border-radius:10px;padding:12px}
+footer{background:var(--ink);color:#cbd5e1;padding:56px 20px 30px}
+.foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:left}
 .foot-grid h4{color:#fff;font-size:16px;margin-bottom:14px}
 .foot-grid a{display:block;color:#94a3b8;text-decoration:none;font-size:14px;margin-bottom:9px}
 .foot-grid a:hover{color:#fff}
 .foot-grid p{font-size:14px;color:#94a3b8;margin-top:8px}
-.foot-bottom{max-width:1150px;margin:36px auto 0;padding-top:20px;border-top:1px solid #1e293b;text-align:center;font-size:13px;color:#64748b}
-.foot-bottom a{color:#22d3ee;text-decoration:none}
+.foot-bottom{max-width:1180px;margin:36px auto 0;padding-top:20px;border-top:1px solid #1e293b;text-align:center;font-size:13px;color:#64748b}
+.foot-bottom a{color:var(--lime);text-decoration:none}
 .wa-float{position:fixed;bottom:22px;right:22px;z-index:200;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .2s}
 .wa-float:hover{transform:scale(1.08)}
 .wa-float svg{width:32px;height:32px;fill:#fff}
-@media(max-width:780px){.hero,.audit{grid-template-columns:1fr}.nav nav a{margin-left:12px}.foot-grid{grid-template-columns:1fr 1fr}}
-
-.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-.post{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
-.post img{width:100%;height:180px;object-fit:cover;display:block}
-.post .body{padding:22px}
-.post .date{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6d28d9;font-weight:700}
-.post h3{font-size:20px;margin:8px 0}
-.post p{color:#64748b;font-size:15px}
-.post details{margin-top:12px;font-size:15px;color:#64748b}
-.post summary{cursor:pointer;font-weight:700;color:#6d28d9}
-.incl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;text-align:left}
-.incl{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-top:3px solid #6d28d9}
-.incl h3{font-size:17px;margin-bottom:6px}
-.incl h3::before{content:"✓ ";color:#6d28d9}
-.incl p{color:#64748b;font-size:14px}
-.share-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px 0 6px}
-.share-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;font-family:'Segoe UI',Arial,sans-serif}
-.share-fb{background:#1877F2}.share-x{background:#111}.share-wa{background:#25D366}.share-ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
-.map-wrap{margin-top:28px}
-.map-wrap iframe{width:100%;height:320px;border:0;border-radius:12px;display:block}
-.news-strip{max-width:1100px;margin:0 auto 40px;padding:36px 20px;background:linear-gradient(120deg,#4f46e5,#db2777);border-radius:14px;text-align:center;color:#fff}
-.news-strip h3{font-size:26px;margin-bottom:8px}
-.news-strip p{opacity:.92;margin-bottom:18px}
-.news-strip form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.news-strip input{padding:12px 16px;border:0;border-radius:999px;min-width:260px;font-size:15px;font-family:inherit}
-.news-strip button{background:#0f172a;color:#0f172aTXT;border:0;border-radius:999px;padding:12px 28px;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit}
-.news-ok{display:none;margin-top:14px;font-weight:700;background:rgba(255,255,255,.18);border-radius:10px;padding:12px}
-.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.shop-item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
-.shop-item img{width:100%;height:170px;object-fit:cover;display:block}
-.shop-item .body{padding:20px}
-.shop-item h3{font-size:20px;margin-bottom:6px}
-.shop-item p{color:#64748b;font-size:15px}
-.shop-item .price{font-size:20px;font-weight:700;color:#6d28d9;margin:8px 0 12px}
-.cart-bar{margin-top:24px;background:#fff;border:2px dashed #6d28d9;border-radius:12px;padding:18px;text-align:center;font-size:16px}
+@media(max-width:860px){.hero,.audit,.roi{grid-template-columns:1fr}.services,.case-grid,.blog-grid,.incl-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}.nav nav a{margin-left:12px}}
 </style>
 </head>
 <body>
-<div class="demo-badge">Demo Website <span>• Boostly</span></div>
+<div class="demo-badge">Demo Website • Boostly</div>
+<div class="demo-note">This is a demo website built by Ruffy Web Studio — a sample design showing what your marketing agency website could look like.</div>
 <header>
   <div class="nav">
     <div class="logo">Boostly<span>.</span></div>
-    <nav><a href="#services">Services</a><a href="#results">Results</a><a href="#cases">Case Studies</a><a href="#audit">Free Audit</a></nav>
+    <nav><a href="#services">Services</a><a href="#roi">ROI Calculator</a><a href="#cases">Case Studies</a><a href="#audit">Free Audit</a></nav>
     <a class="cta" href="#audit">Free Audit</a>
   </div>
   <div class="hero">
@@ -153,7 +169,7 @@ footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
       <a class="btn btn-ghost" href="#cases">See Our Work</a>
     </div>
     <div class="dash">
-      <img src="https://picsum.photos/seed/marketing-team/800/400" alt="Boostly Digital marketing team planning a campaign together" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80" alt="Marketing analytics dashboard on a laptop" loading="lazy">
       <h3>Live campaign snapshot — Sample Client</h3>
       <div class="metric"><span>Organic traffic</span><b>+148%</b></div>
       <div class="bar"><i style="width:82%"></i></div>
@@ -169,12 +185,35 @@ footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
 <section id="services">
   <div class="sec-head"><span class="kicker">What We Do</span><h2>Our Services — Full-Funnel Growth, Under One Roof</h2><p>No juggling five freelancers. One senior team owns your traffic, your leads and your revenue.</p></div>
   <div class="services">
-    <div class="svc" style="border-top-color:#4f46e5"><div class="icon" style="background:#e0e7ff"><svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><div class="tagline">Search</div><h3>SEO &amp; Content</h3><p>Rank on page one for the searches your customers actually make — and stay there with content that converts.</p></div>
-    <div class="svc" style="border-top-color:#db2777"><div class="icon" style="background:#fce7f3"><svg viewBox="0 0 24 24" fill="none" stroke="#db2777" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></div><div class="tagline">Paid Media</div><h3>Google &amp; Meta Ads</h3><p>Profitable campaigns, tested weekly. Every dollar tracked to a lead, a sale or a booked call.</p></div>
-    <div class="svc" style="border-top-color:#06b6d4"><div class="icon" style="background:#cffafe"><svg viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg></div><div class="tagline">Social</div><h3>Social Media Growth</h3><p>Reels, posts and community that turn followers into fans — and fans into paying customers.</p></div>
-    <div class="svc" style="border-top-color:#f59e0b"><div class="icon" style="background:#fef3c7"><svg viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 9h16M9 20h6"/></svg></div><div class="tagline">Web &amp; CRO</div><h3>Landing Pages &amp; CRO</h3><p>Fast pages built to convert, with A/B tests that keep lifting your conversion rate month after month.</p></div>
-    <div class="svc" style="border-top-color:#10b981"><div class="icon" style="background:#d1fae5"><svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M4 4v16M22 6l-10 7L2 6"/></svg></div><div class="tagline">Retention</div><h3>Email Marketing &amp; Automation</h3><p>Welcome flows, abandoned-cart recovery and newsletters that bring customers back again and again.</p></div>
-    <div class="svc" style="border-top-color:#8b5cf6"><div class="icon" style="background:#ede9fe"><svg viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div><div class="tagline">Data</div><h3>Analytics &amp; Reporting</h3><p>A clear monthly report you can actually understand — what worked, what it cost, what happens next.</p></div>
+    <div class="svc"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3f6212" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><div class="tagline">Search</div><h3>SEO &amp; Content</h3><p>Rank on page one for the searches your customers actually make — and stay there with content that converts.</p></div>
+    <div class="svc"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3f6212" stroke-width="2"><path d="M3 11l18-8-8 18-2-8z"/></svg></div><div class="tagline">Paid Media</div><h3>Google &amp; Meta Ads</h3><p>Profitable campaigns, tested weekly. Every dollar tracked to a lead, a sale or a booked call.</p></div>
+    <div class="svc"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3f6212" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg></div><div class="tagline">Social</div><h3>Social Media Growth</h3><p>Reels, posts and community that turn followers into fans — and fans into paying customers.</p></div>
+    <div class="svc"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3f6212" stroke-width="2"><path d="M4 4h16v12H4z"/><path d="M4 9h16M9 20h6"/></svg></div><div class="tagline">Web &amp; CRO</div><h3>Landing Pages &amp; CRO</h3><p>Fast pages built to convert, with A/B tests that keep lifting your conversion rate month after month.</p></div>
+    <div class="svc"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3f6212" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M4 4v16M22 6l-10 7L2 6"/></svg></div><div class="tagline">Retention</div><h3>Email Marketing &amp; Automation</h3><p>Welcome flows, abandoned-cart recovery and newsletters that bring customers back again and again.</p></div>
+    <div class="svc"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#3f6212" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div><div class="tagline">Data</div><h3>Analytics &amp; Reporting</h3><p>A clear monthly report you can actually understand — what worked, what it cost, what happens next.</p></div>
+  </div>
+</section>
+
+<section id="roi" style="padding-top:0">
+  <div class="roi">
+    <div>
+      <h2>What Could Marketing Earn You?</h2>
+      <p>Drag the sliders and see a rough estimate of the leads and revenue a campaign like ours typically generates. Figures are illustrative — your free audit gives you exact numbers for your business.</p>
+      <label for="spend">Monthly ad spend: <span class="range-val" id="spendVal">$2,000</span></label>
+      <input type="range" id="spend" min="500" max="10000" step="250" value="2000" oninput="calcROI()">
+      <label for="cpl">Average cost per lead: <span class="range-val" id="cplVal">$25</span></label>
+      <input type="range" id="cpl" min="5" max="100" step="5" value="25" oninput="calcROI()">
+      <label for="value">Average value of one customer: <span class="range-val" id="valueVal">$300</span></label>
+      <input type="range" id="value" min="50" max="2000" step="50" value="300" oninput="calcROI()">
+    </div>
+    <div class="roi-out">
+      <div class="row"><span>Estimated leads / month</span><b id="roiLeads">80</b></div>
+      <div class="row"><span>Estimated new customers*</span><b id="roiCust">16</b></div>
+      <div class="row"><span>Estimated monthly revenue</span><b id="roiRev">$4,800</b></div>
+      <div class="row"><span>Estimated return on spend</span><b id="roiRoas">2.4×</b></div>
+      <small>*Assumes 20% of leads become paying customers — a typical rate for the campaigns we run. Your free audit replaces these estimates with figures for your own business.</small>
+      <a class="btn" href="#audit" style="display:block;text-align:center;margin-top:18px">Get My Free Audit</a>
+    </div>
   </div>
 </section>
 
@@ -196,19 +235,19 @@ footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
     <button class="tab" data-filter="saas">SaaS</button>
   </div>
   <div class="case-grid" id="case-grid">
-    <div class="case" data-type="ecommerce"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-1/800/600') center/cover,linear-gradient(135deg,#4f46e5,#06b6d4)">GlowSkin — Beauty Store</div><div class="body"><h3>From $8k to $41k / month</h3><p>Full-funnel Meta ads + SEO rebuild for a skincare brand that was stuck on page three.</p><div class="results"><div><b>5.1×</b><span>ROAS</span></div><div><b>+212%</b><span>Revenue</span></div><div><b>-38%</b><span>Cost / sale</span></div></div></div></div>
-    <div class="case" data-type="local"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-2/800/600') center/cover,linear-gradient(135deg,#db2777,#f59e0b)">SmileCare — Dental Clinic</div><div class="body"><h3>Booked out 6 weeks ahead</h3><p>Local SEO + Google Ads filled the diary of a two-chair clinic in a competitive city.</p><div class="results"><div><b>312</b><span>Leads / mo</span></div><div><b>#1</b><span>Maps rank</span></div><div><b>4.9★</b><span>Rating</span></div></div></div></div>
-    <div class="case" data-type="saas"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-3/800/600') center/cover,linear-gradient(135deg,#7c3aed,#ec4899)">TaskFlow — SaaS Startup</div><div class="body"><h3>0 to 12,000 signups in 9 months</h3><p>Content engine + paid search turned a quiet product launch into a waiting list.</p><div class="results"><div><b>12k</b><span>Signups</span></div><div><b>$11</b><span>Cost / signup</span></div><div><b>+340%</b><span>Organic</span></div></div></div></div>
-    <div class="case" data-type="ecommerce"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-4/800/600') center/cover,linear-gradient(135deg,#059669,#06b6d4)">UrbanThread — Fashion</div><div class="body"><h3>Abandoned carts cut in half</h3><p>Email flows + retargeting recovered revenue the store was losing every single day.</p><div class="results"><div><b>+96%</b><span>Sales</span></div><div><b>31%</b><span>Email revenue</span></div><div><b>3.8×</b><span>ROAS</span></div></div></div></div>
-    <div class="case" data-type="local"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-5/800/600') center/cover,linear-gradient(135deg,#ea580c,#f59e0b)">FitZone — Gym Chain</div><div class="body"><h3>480 new members in one quarter</h3><p>Hyper-local ads + a trial-offer landing page filled three locations at once.</p><div class="results"><div><b>480</b><span>Members</span></div><div><b>$18</b><span>Cost / member</span></div><div><b>+74%</b><span>Trials</span></div></div></div></div>
-    <div class="case" data-type="saas"><div class="art" style="background:url('https://picsum.photos/seed/marketing-case-6/800/600') center/cover,linear-gradient(135deg,#0f172a,#4f46e5)">InvoicePro — Fintech</div><div class="body"><h3>Demo bookings up 3×</h3><p>LinkedIn ads + a conversion-focused site rebuild for a B2B invoicing tool.</p><div class="results"><div><b>3×</b><span>Demos</span></div><div><b>-27%</b><span>Cost / demo</span></div><div><b>22%</b><span>Close rate</span></div></div></div></div>
+    <div class="case" data-type="ecommerce"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1600&q=80" alt="Marketing team planning a campaign" loading="lazy"><div class="body"><h3>GlowSkin — Beauty Store</h3><p>From $8k to $41k / month — full-funnel Meta ads + SEO rebuild for a skincare brand stuck on page three.</p><div class="results"><div><b>5.1×</b><span>ROAS</span></div><div><b>+212%</b><span>Revenue</span></div><div><b>-38%</b><span>Cost / sale</span></div></div></div></div>
+    <div class="case" data-type="local"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1600&q=80" alt="Team working at a whiteboard" loading="lazy"><div class="body"><h3>SmileCare — Dental Clinic</h3><p>Booked out 6 weeks ahead — local SEO + Google Ads filled the diary of a two-chair clinic in a competitive city.</p><div class="results"><div><b>312</b><span>Leads / mo</span></div><div><b>#1</b><span>Maps rank</span></div><div><b>4.9★</b><span>Rating</span></div></div></div></div>
+    <div class="case" data-type="saas"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80" alt="Analytics dashboard on screen" loading="lazy"><div class="body"><h3>TaskFlow — SaaS Startup</h3><p>0 to 12,000 signups in 9 months — content engine + paid search turned a quiet product launch into a waiting list.</p><div class="results"><div><b>12k</b><span>Signups</span></div><div><b>$11</b><span>Cost / signup</span></div><div><b>+340%</b><span>Organic</span></div></div></div></div>
+    <div class="case" data-type="ecommerce"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80" alt="Team working on laptops together" loading="lazy"><div class="body"><h3>UrbanThread — Fashion</h3><p>Abandoned carts cut in half — email flows + retargeting recovered revenue the store was losing every day.</p><div class="results"><div><b>+96%</b><span>Sales</span></div><div><b>31%</b><span>Email revenue</span></div><div><b>3.8×</b><span>ROAS</span></div></div></div></div>
+    <div class="case" data-type="local"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80" alt="Team collaborating in an office" loading="lazy"><div class="body"><h3>FitZone — Gym Chain</h3><p>480 new members in one quarter — hyper-local ads + a trial-offer landing page filled three locations at once.</p><div class="results"><div><b>480</b><span>Members</span></div><div><b>$18</b><span>Cost / member</span></div><div><b>+74%</b><span>Trials</span></div></div></div></div>
+    <div class="case" data-type="saas"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1600&q=80" alt="Presenter showing results to a team" loading="lazy"><div class="body"><h3>InvoicePro — Fintech</h3><p>Demo bookings up 3× — LinkedIn ads + a conversion-focused site rebuild for a B2B invoicing tool.</p><div class="results"><div><b>3×</b><span>Demos</span></div><div><b>-27%</b><span>Cost / demo</span></div><div><b>22%</b><span>Close rate</span></div></div></div></div>
   </div>
 </section>
 
 <section style="padding-top:0">
   <div class="video-sec">
     <div class="sec-head"><span class="kicker">Watch How We Work</span><h2>Inside A Boostly Strategy Session</h2><p>Press play to see a marketing team planning a campaign — the same kind of teamwork that goes into growing your brand.</p></div>
-    <video controls preload="metadata" poster="https://picsum.photos/seed/marketing-video/800/450">
+    <video controls preload="metadata" poster="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80">
       <source src="https://videos.pexels.com/video-files/6558232/6558232-hd_1920_1080_25fps.mp4" type="video/mp4">
       Your browser does not support the video tag.
     </video>
@@ -226,40 +265,40 @@ footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
   </div>
 </section>
 
-<section id="blog">
+<section id="blog" style="padding-top:0">
 <div class="sec-head"><span class="kicker">From The Blog</span><h2>Marketing Notes &amp; Ideas</h2><p>Practical growth tips from our team — new posts every month.</p></div><div class="blog-grid">
 <article class="post">
-<img src="https://picsum.photos/seed/marketing-blog-1/800/600" alt="Why Your Google Business Profile Is Your Best Free Advert" loading="lazy">
+<img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=1600&q=80" alt="Marketing strategy desk" loading="lazy">
 <div class="body"><div class="date">10 Dec 2026</div><h3>Why Your Google Business Profile Is Your Best Free Advert</h3><p>It costs nothing, it shows up before your website does, and most local businesses barely fill it in.</p>
 <details><summary>Read more</summary><p>A complete profile with photos, opening hours, services and fresh posts can put you on the map — literally. Add new photos every month, answer every review, and post your offers there. It is the closest thing to free advertising on the internet.</p></details></div>
 </article>
 <article class="post">
-<img src="https://picsum.photos/seed/marketing-blog-2/800/600" alt="We Tested 3 Ad Creatives — Here Is What Actually Sold" loading="lazy">
+<img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1600&q=80" alt="Two colleagues discussing a campaign" loading="lazy">
 <div class="body"><div class="date">2 Dec 2026</div><h3>We Tested 3 Ad Creatives — Here Is What Actually Sold</h3><p>Same budget, same audience, three very different ads. Only one of them made money.</p>
 <details><summary>Read more</summary><p>The winner was not the prettiest ad — it was the one with a real customer photo and one clear promise. Pretty stock images lost to honest, specific creative every time. Test your ads like this before you spend big.</p></details></div>
 </article>
 <article class="post">
-<img src="https://picsum.photos/seed/marketing-blog-3/800/600" alt="SEO In 2027: What Still Works (And What Does Not)" loading="lazy">
+<img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=1600&q=80" alt="Modern office team at work" loading="lazy">
 <div class="body"><div class="date">20 Nov 2026</div><h3>SEO In 2027: What Still Works (And What Does Not)</h3><p>Helpful content, fast pages and real reviews still win. Keyword stuffing and bought links still lose.</p>
 <details><summary>Read more</summary><p>Google keeps rewarding pages that genuinely answer the search. Write for the customer first, keep your site fast, and earn links from real businesses. The shortcuts stopped working years ago — the basics never did.</p></details></div>
 </article>
 </div>
 </section>
 
-<section id="included">
+<section id="included" style="padding-top:0">
 <div class="sec-head"><span class="kicker">Your Website, Complete</span><h2>What's Included In Your Website</h2><p>Every website we build comes with all of this included — and this demo page already shows it working.</p></div><div class="incl-grid">
 <div class="incl"><h3>Fully Responsive Design</h3><p>Looks perfect on phones, tablets and desktops — try resizing this page.</p></div>
 <div class="incl"><h3>Blog Integration</h3><p>A built-in blog with real posts — see the blog section on this page.</p></div>
 <div class="incl"><h3>Social Media Sharing</h3><p>One-tap share buttons for Facebook, X, WhatsApp and Instagram — try them below.</p></div>
 <div class="incl"><h3>Google Maps Integration</h3><p>An embedded map so customers can find the business — see it below.</p></div>
 <div class="incl"><h3>Custom Contact Form</h3><p>Claim a free audit with the form below — with an instant on-screen confirmation.</p></div>
-<div class="incl"><h3>Online Booking & E-Commerce</h3><p>Book your free audit online with the form below — a working demo of the online booking your own website can have.</p></div>
+<div class="incl"><h3>Online Booking &amp; E-Commerce</h3><p>Book your free audit online with the form below — a working demo of the online booking your own website can have.</p></div>
 <div class="incl"><h3>Free SEO</h3><p>Title, meta description and Open Graph tags are already set on this page, so Google and social media show it properly.</p></div>
 <div class="incl"><h3>Speed Optimization</h3><p>Lightweight code and optimised images, so pages load fast on any connection.</p></div>
 <div class="incl"><h3>User-Friendly Admin Panel</h3><p>Update text, photos and prices yourself from a simple dashboard — no coding needed.</p></div>
 <div class="incl"><h3>Theme Customization</h3><p>Colours, fonts and layout matched to your brand.</p></div>
 <div class="incl"><h3>24/7 Support</h3><p>Help whenever you need it, day or night.</p></div>
-<div class="incl"><h3>Newsletter & Opt-In</h3><p>A newsletter signup form is on this page — join the list below.</p></div>
+<div class="incl"><h3>Newsletter &amp; Opt-In</h3><p>A newsletter signup form is on this page — join the list below.</p></div>
 <div class="incl"><h3>Aesthetic Professional Layout</h3><p>A modern, clean design that makes your business look its best.</p></div>
 </div>
 <p style="text-align:center;margin:28px 0 0;font-weight:700">Share this page:</p>
@@ -269,11 +308,11 @@ footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
 <a class="share-btn share-wa" href="https://api.whatsapp.com/send?text=Check%20out%20this%20demo%20website%3A%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-marketing.html" target="_blank" rel="noopener">WhatsApp</a>
 <a class="share-btn share-ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Instagram</a>
 </div>
-<p style="text-align:center;color:MUTED;font-size:14px">The buttons above open each network's share dialog for this demo page. Instagram opens our studio profile, as Instagram has no web share dialog.</p>
+<p style="text-align:center;color:var(--muted);font-size:14px">The buttons above open each network's share dialog for this demo page. Instagram opens our studio profile, as Instagram has no web share dialog.</p>
 <div class="map-wrap">
 <h3 style="text-align:center;margin-bottom:12px">Find Us On The Map</h3>
 <iframe src="https://maps.google.com/maps?q=Times%20Square%20New%20York&output=embed" loading="lazy" title="Map — Times Square, New York — where our head office sits" referrerpolicy="no-referrer-when-downgrade"></iframe>
-<p style="text-align:center;color:MUTED;font-size:14px;margin-top:10px">Times Square, New York — where our head office sits</p>
+<p style="text-align:center;color:var(--muted);font-size:14px;margin-top:10px">Times Square, New York — where our head office sits</p>
 </div>
 </section>
 
@@ -323,7 +362,7 @@ footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 30px}
     <div>
       <h4>Company</h4>
       <a href="#cases">Case Studies</a>
-      <a href="#results">Results</a>
+      <a href="#roi">ROI Calculator</a>
       <a href="#audit">Free Audit</a>
       <a href="#services">Our Services</a>
     </div>
@@ -351,6 +390,22 @@ document.querySelectorAll('.tab').forEach(function(btn){
     });
   });
 });
+function calcROI(){
+  var spend=parseFloat(document.getElementById('spend').value)||0;
+  var cpl=parseFloat(document.getElementById('cpl').value)||1;
+  var val=parseFloat(document.getElementById('value').value)||0;
+  document.getElementById('spendVal').textContent='$'+spend.toLocaleString();
+  document.getElementById('cplVal').textContent='$'+cpl;
+  document.getElementById('valueVal').textContent='$'+val.toLocaleString();
+  var leads=Math.round(spend/cpl);
+  var cust=Math.round(leads*0.20);
+  var rev=cust*val;
+  document.getElementById('roiLeads').textContent=leads.toLocaleString();
+  document.getElementById('roiCust').textContent=cust.toLocaleString();
+  document.getElementById('roiRev').textContent='$'+rev.toLocaleString();
+  document.getElementById('roiRoas').textContent=(rev/spend).toFixed(1)+'×';
+}
+calcROI();
 var counters=document.querySelectorAll('.stat .num');
 var counted=false;
 function runCounters(){
